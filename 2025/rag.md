@@ -62,3 +62,5 @@ Reasoning RAG 以“快思”式固定模块流水线与“慢想”式自主检
 RetroInfer 将 KV-Cache 视为向量仓库，提出 Wave Index（注意力感知向量索引）与 Wave Buffer（异构内存调度器）。推理时先用 Wave Index 的三区近似（稳态区 + 检索区 + 估计区）挑出最关键 token，再让注意力仅在 1.8% KV 上精确计算，其余用质心估计，复杂度从 O(n²) 降到 O(k·n)。实验显示在长上下文任务上，解码吞吐比全注意力提升 4.5×，比现有稀疏注意力再快 10.5×，显存占用<5%，精度与全注意力持平。
 
 ![](https://i.imgur.com/Bxyx2kA.png)
+## VeritasGraph
+[VeritasGraph](https://github.com/bibinprathap/VeritasGraph) is an MIT-licensed, on-premises GraphRAG framework and MCP server with ontology-guided extraction, strict source attribution, governed citation-aware answers, answer receipts, and read-only structured-data access. Install the MCP server with `uvx veritasgraph-mcp`.
